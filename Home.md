@@ -1,0 +1,2 @@
+<div class="col6"><a href="https://cutt.ly/DDNrefSEO" target="_blank" rel="noopener noreferrer nofollow" class="btn log tb tc">MASUK</a></div>
+<div class="col6"><a href="https://cutt.ly/DDNrefSEO" target="_blank" rel="noopener noreferrer nofollow" class="btn reg tb tc">RTP Slot</a></div>
